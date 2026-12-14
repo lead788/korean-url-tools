@@ -1,6 +1,6 @@
 {
   "name": "korean-url-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "웹페이지를 캡처해 글자 위치와 함께 돌려주고 두 URL 페이지의 유사도를 비교하는 Node.js 라이브러리 | Capture a web page with text coordinates and compare the similarity of two URLs. | captureWebPageWithText(), compareUrls() | APICK REST API client",
   "keywords": [
     "korean",
