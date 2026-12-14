@@ -1,0 +1,52 @@
+{
+  "name": "korean-url-tools",
+  "version": "1.0.0",
+  "description": "웹페이지를 캡처해 글자 위치와 함께 돌려주고 두 URL 페이지의 유사도를 비교하는 Node.js 라이브러리 | Capture a web page with text coordinates and compare the similarity of two URLs. | captureWebPageWithText(), compareUrls() | APICK REST API client",
+  "keywords": [
+    "korean",
+    "korea",
+    "url-similarity",
+    "page-compare",
+    "web-capture",
+    "웹페이지캡처",
+    "URL유사도",
+    "페이지비교",
+    "텍스트좌표",
+    "피싱탐지",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/web_capture_extract?utm_source=npm&utm_medium=lib&utm_campaign=korean-url-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-url-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-url-tools/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
